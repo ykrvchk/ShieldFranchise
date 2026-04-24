@@ -1,0 +1,57 @@
+/* ================================================
+   ShieldFranchise — Print Styles (PDF)
+   © Кравчук Юлія 2026
+   ================================================ */
+
+@media print {
+  * { box-shadow: none !important; animation: none !important; }
+
+  .navbar, .hero, .about, .franchise-types,
+  .conditions, .contact, .footer-brand .footer-social,
+  .result-actions, .calc-form { display: none !important; }
+
+  body { background: white; color: #111; font-family: Arial, sans-serif; }
+
+  .calculator-section {
+    padding: 0 !important;
+    background: white !important;
+  }
+  .calculator-section::before { display: none; }
+  .calculator-section .section-header { display: block !important; }
+  .calculator-section .section-title { color: #0a1628 !important; font-size: 1.5rem !important; }
+  .calculator-section .section-subtitle { color: #666 !important; }
+
+  .calculator-wrapper { grid-template-columns: 1fr !important; }
+  .calc-form { display: none !important; }
+  .calc-result {
+    border: 2px solid #0a1628 !important;
+    border-radius: 12px !important;
+    padding: 28px !important;
+    max-width: 600px !important;
+    margin: 0 auto !important;
+  }
+  .result-header h3 { color: #0a1628 !important; }
+  .result-item { background: #f5f5f5 !important; break-inside: avoid; }
+  .result-total { background: #0a1628 !important; color: white !important; }
+  .total-value { color: #c8922a !important; }
+  .result-monthly { background: #f0f0f0 !important; }
+  .result-payback { background: #eaf7f0 !important; border: 1px solid #1a9e5c !important; }
+
+  .footer {
+    display: block !important;
+    background: #0a1628 !important;
+    color: white !important;
+    padding: 16px 24px !important;
+    text-align: center;
+    break-before: page;
+  }
+  .footer-grid, .footer-divider { display: none !important; }
+  .footer-bottom { display: block !important; padding: 0 !important; }
+  .footer-copy p { color: rgba(255,255,255,0.5) !important; font-size: 0.72rem !important; }
+  .footer-dev { color: #c8922a !important; }
+
+  @page {
+    margin: 20mm;
+    size: A4;
+  }
+}
